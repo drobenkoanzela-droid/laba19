@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3d3d3d;
+    padding: 12px 24px;
+}
+
+.header__logo {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.header__btn {
+    background-color: #5a5a5a;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.header__btn:hover {
+    background-color: #777777;
+}
+
+/* ===== OVERLAY ===== */
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 100;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay.active {
+    display: flex;
+}
+
+/* ===== MODAL ===== */
+.modal {
+    background-color: #ffffff;
+    width: 420px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.modal__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3d3d3d;
+    padding: 14px 18px;
+}
+
+.modal__title {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.modal__close {
+    background: none;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 2px 7px;
+    line-height: 1;
+}
+
+.modal__close:hover {
+    background-color: #777777;
+}
+
+/* ===== FORM ===== */
+.modal__form {
+    padding: 18px 20px;
+}
+
+.form__group {
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form__group label {
+    font-size: 13px;
+    color: #333333;
+    margin-bottom: 4px;
+}
+
+.form__group input,
+.form__group textarea,
+.form__group select {
+    border: 1px solid #c0c0c0;
+    border-radius: 2px;
+    padding: 7px 9px;
+    font-size: 13px;
+    outline: none;
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+}
+
+.form__group input:focus,
+.form__group textarea:focus,
+.form__group select:focus {
+    border-color: #888888;
+    background-color: #ffffff;
+}
+
+.form__group input.input--error,
+.form__group textarea.input--error,
+.form__group select.input--error {
+    border-color: #cc0000;
+}
+
+.form__error {
+    font-size: 11px;
+    color: #cc0000;
+    margin-top: 3px;
+    min-height: 14px;
+}
+
+.form__group textarea {
+    resize: vertical;
+}
+
+.form__group select {
+    cursor: pointer;
+}
+
+/* ===== SAVE BUTTON ===== */
+.form__actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.btn__save {
+    background-color: #e8e8e8;
+    border: 1px solid #b0b0b0;
+    color: #333333;
+    padding: 9px 30px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.btn__save:hover {
+    background-color: #d0d0d0;
+}
